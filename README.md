@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, I'm Rajesh 👋
+Domain expert in **Fintech** and **TravelTech**, building AI-powered products
+using Bubble.io and, Google Gemini, the Claude API. Experienced with JSON REST and SOAP API integrations.
 
-<!--
-**Rajethakur2/Rajethakur2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️ Skills & Tools
+- **No-code/Low-code:** Bubble.io (vibe coding, complex workflows, APIs)
+- **AI Development:** Claude API, Gemini API, AI agent design, LLM-powered SaaS
+- **APIs:** JSON REST APIs, SOAP APIs
+- **Industry Expertise:** Fintech | TravelTech
 
-Here are some ideas to get you started:
+## 🚀 Currently Building
+**AIAgent** — AI-powered residential property search for real estate 
+- Searching based on static dimensions,multi source information e.g. distance to public transport, safety ratings, downtown vibes 
+- Stack: Bubble.io + Claude API + Google Gemini
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 -->
